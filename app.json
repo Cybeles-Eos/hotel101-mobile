@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "hotel101-mobile",
+    "name": "Ayos Negosyo",
     "slug": "hotel101-mobile",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "hotel101mobile",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -28,9 +28,9 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#0F6A58",
+          "image": "./assets/branding/ayos-logo.png",
+          "imageWidth": 96
         }
       ]
     ],

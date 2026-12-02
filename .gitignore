@@ -36,6 +36,9 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# Local browser review artifacts
+.review/
+
 example
 
 # generated native folders
